@@ -1,48 +1,43 @@
-# Özdemir Blog
+# Travel With Özdemir Family - Frontend
 
-Blog uygulaması - React frontend ve Node.js backend.
+React frontend application for the travel blog.
 
-## Gereksinimler
+## 📚 Tech Stack
 
-- Node.js (v16+)
-- MySQL Server
-- AWS S3 (opsiyonel)
+- React 18
+- TypeScript
+- Axios
+- React Router
 
-## Kurulum
+## 🚀 Setup
 
-### Backend
-```bash
-cd backend
-npm install
-npm run dev
-```
-
-### Frontend
 ```bash
 cd frontend
 npm install
 npm start
 ```
 
-## 📚 Teknolojiler
+Frontend runs on `http://localhost:3000`
 
-- **Frontend**: React, TypeScript, Axios
-- **Backend**: Node.js, Express
-- **Database**: MySQL (MySQL Workbench ile yönetim)
-- **Storage**: AWS S3
-- **Deployment**: Docker, Heroku, Vercel, AWS
+## 🔧 Environment Variables
 
-## 📖 API Endpoints
+Create `frontend/.env` file:
 
-- `GET /api/posts` - Tüm blog yazılarını getir
-- `GET /api/posts/:id` - Belirli bir yazıyı getir
-- `POST /api/posts` - Yeni yazı oluştur (admin)
-- `PUT /api/posts/:id` - Yazı güncelle (admin)
-- `DELETE /api/posts/:id` - Yazı sil (admin)
-- `POST /api/upload` - Fotoğraf yükle (S3'e)
+```
+REACT_APP_API_URL=http://localhost:5001/api
+```
 
-## 🔧 Development
+For production, set `REACT_APP_API_URL` to your backend URL.
 
-Backend portu: `5001`
-Frontend portu: `3000`
+## 🏗️ Build
 
+```bash
+cd frontend
+npm run build
+```
+
+## 🚢 Deployment
+
+Deployed on Netlify. See `frontend/netlify.toml` for configuration.
+
+Domain: **travelwithozdemirfamily**

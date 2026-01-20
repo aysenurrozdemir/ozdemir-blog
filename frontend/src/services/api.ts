@@ -48,9 +48,13 @@ export const uploadImage = async (imageFile: File): Promise<UploadResponse> => {
   const formData = new FormData();
   formData.append('image', imageFile);
   
-  const backendUrl = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
+  const backendUrl = process.env.REACT_APP_API_URL || '/api';
+  const uploadUrl = backendUrl.startsWith('http') 
+    ? `${backendUrl}/upload/image`
+    : `${backendUrl}/upload/image`;
+  
   const response = await axios.post<UploadResponse>(
-    `${backendUrl}/upload/image`,
+    uploadUrl,
     formData,
     {
       timeout: 30000,
